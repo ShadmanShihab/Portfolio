@@ -1,9 +1,11 @@
 import './App.css';
+import 'bootstrap/dist/css/bootstrap.min.css';
+import Navbar from './components/header/Navbar';
 
 function App() {
   return (
-    <div className="App">
-      <h1>Hello React App</h1>
+    <div className="portfolio">
+      <Navbar/>
     </div>
   );
 }
